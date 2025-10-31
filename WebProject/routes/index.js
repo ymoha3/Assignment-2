@@ -7,13 +7,13 @@ router.get('/', function(req, res, next) {
 });
 
 /* GET home page. */
-router.get('/', function(req, res, next) {
+router.get('/home', function(req, res, next) {
   res.render('index', { title: 'Home Page' });
 });
 
 /* GET About Me page. */
 router.get('/about', function(req, res, next) {
-  res.render('index', { title: 'Home Page' });
+  res.render('index', { title: 'about' });
 });
 
 /* GET Projects page. */
