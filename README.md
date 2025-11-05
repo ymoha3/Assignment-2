@@ -43,11 +43,17 @@ Live Site Link: https://a-2-qnqo.onrender.com/
 
 
 File Structure:
+
 ├── A-2
+
 ├── hooks
+
 ├── info
+
 ├── logs
+
 ├── node_modules
+
 ├── public
 	├── asset
 		├── assets/images
@@ -61,10 +67,13 @@ video-poster.jpg
 video-poster2.jpg
 website.png
 zen.png
+
 ├── content
 	app.css
+  
 ├── script
-	app.js          
+	app.js
+  
 ├── routes
 index.js
 users.js
@@ -81,16 +90,15 @@ users.js
 		error.ejs
 		home.ejs
 		Index.ejs
+
 projects.ejs
-
-
-
-
 
 ├── app.js           
 ├── package-lock.json          
 ├── package.json          
 └── server.js                       
+
+
 
 
 
